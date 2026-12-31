@@ -1,0 +1,23 @@
+# Live Aurora: purple-navy background, bright colours
+background = #25224d
+foreground = #e6e8f5
+cursor-color = #5ef1ff
+cursor-text = #25224d
+selection-background = #6f5bd6
+selection-foreground = #ffffff
+palette = 0=#37336b
+palette = 1=#ff5c7a
+palette = 2=#5af78e
+palette = 3=#ffd166
+palette = 4=#5ca8ff
+palette = 5=#d67bff
+palette = 6=#4de8e0
+palette = 7=#d5d8ea
+palette = 8=#9a9fc8
+palette = 9=#ff8199
+palette = 10=#8affb0
+palette = 11=#ffe08f
+palette = 12=#8cc4ff
+palette = 13=#e6a6ff
+palette = 14=#8cfaf4
+palette = 15=#ffffff

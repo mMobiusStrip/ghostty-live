@@ -1,0 +1,73 @@
+{
+  "logo": {
+    "type": "file",
+    "source": "~/.config/ghostty/live/mascot.txt",
+    "padding": {
+      "top": 4,
+      "left": 2,
+      "right": 4
+    }
+  },
+  "display": {
+    "separator": " → ",
+    "key": {
+      "width": 3
+    },
+    "color": {
+      "keys": "38;2;187;154;247",
+      "title": "38;2;122;162;247",
+      "separator": "38;2;86;95;137",
+      "output": "38;2;192;202;245"
+    }
+  },
+  "modules": [
+    {
+      "type": "os",
+      "key": ""
+    },
+    {
+      "type": "kernel",
+      "key": ""
+    },
+    {
+      "type": "cpu",
+      "key": "",
+      "format": "{name}"
+    },
+    {
+      "type": "gpu",
+      "key": "󰢅",
+      "format": "{name}",
+      "hideType": "integrated"
+    },
+    {
+      "type": "memory",
+      "key": ""
+    },
+    {
+      "type": "packages",
+      "key": ""
+    },
+    {
+      "type": "de",
+      "key": ""
+    },
+    {
+      "type": "shell",
+      "key": ""
+    },
+    {
+      "type": "terminal",
+      "key": ""
+    },
+    {
+      "type": "uptime",
+      "key": ""
+    },
+    {
+      "type": "colors",
+      "symbol": "circle",
+      "paddingLeft": 2
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+# Neon label prompt, used only inside Ghostty.
+
+format = "$username$directory$git_branch$git_status$c$elixir$elm$golang$gradle$haskell$java$julia$maven$nodejs$bun$nim$rust$scala$docker_context$time$character"
+
+[username]
+show_always = true
+style_user = ""
+style_root = ""
+format = "[](fg:#ff5c9e)[$user](bold bg:#ff5c9e fg:#1a1838)[](fg:#ff5c9e) "
+
+[directory]
+truncation_length = 3
+truncation_symbol = "…/"
+format = "[](fg:#b388ff)[$path](bold bg:#b388ff fg:#1a1838)[](fg:#b388ff) "
+
+[git_branch]
+symbol = ""
+format = "[](fg:#5ca8ff)[$symbol $branch](bold bg:#5ca8ff fg:#1a1838)[](fg:#5ca8ff) "
+
+[git_status]
+format = "([$all_status$ahead_behind](bold fg:#ffd166) )"
+
+[docker_context]
+format = "[](fg:#5af78e)[$symbol$context](bold bg:#5af78e fg:#1a1838)[](fg:#5af78e) "
+
+[time]
+disabled = false
+time_format = "%R"
+format = "[](fg:#4de8e0)[󰥔 $time](bold bg:#4de8e0 fg:#1a1838)[](fg:#4de8e0) "
+
+[character]
+success_symbol = "[❯](bold fg:#5ef1ff)"
+error_symbol = "[❯](bold fg:#ff5c7a)"
+
+[c]
+format = "[](fg:#ffd166)[$symbol($version)](bold bg:#ffd166 fg:#1a1838)[](fg:#ffd166) "
+
+[elixir]
+format = "[](fg:#ffd166)[$symbol($version)](bold bg:#ffd166 fg:#1a1838)[](fg:#ffd166) "
+
+[elm]
+format = "[](fg:#ffd166)[$symbol($version)](bold bg:#ffd166 fg:#1a1838)[](fg:#ffd166) "
+
+[golang]
+format = "[](fg:#ffd166)[$symbol($version)](bold bg:#ffd166 fg:#1a1838)[](fg:#ffd166) "
+
+[gradle]
+format = "[](fg:#ffd166)[$symbol($version)](bold bg:#ffd166 fg:#1a1838)[](fg:#ffd166) "
+
+[haskell]
+format = "[](fg:#ffd166)[$symbol($version)](bold bg:#ffd166 fg:#1a1838)[](fg:#ffd166) "
+
+[java]
+format = "[](fg:#ffd166)[$symbol($version)](bold bg:#ffd166 fg:#1a1838)[](fg:#ffd166) "
+
+[julia]
+format = "[](fg:#ffd166)[$symbol($version)](bold bg:#ffd166 fg:#1a1838)[](fg:#ffd166) "
+
+[maven]
+format = "[](fg:#ffd166)[$symbol($version)](bold bg:#ffd166 fg:#1a1838)[](fg:#ffd166) "
+
+[nodejs]
+format = "[](fg:#ffd166)[$symbol($version)](bold bg:#ffd166 fg:#1a1838)[](fg:#ffd166) "
+
+[bun]
+format = "[](fg:#ffd166)[$symbol($version)](bold bg:#ffd166 fg:#1a1838)[](fg:#ffd166) "
+
+[nim]
+format = "[](fg:#ffd166)[$symbol($version)](bold bg:#ffd166 fg:#1a1838)[](fg:#ffd166) "
+
+[rust]
+format = "[](fg:#ffd166)[$symbol($version)](bold bg:#ffd166 fg:#1a1838)[](fg:#ffd166) "
+
+[scala]
+format = "[](fg:#ffd166)[$symbol($version)](bold bg:#ffd166 fg:#1a1838)[](fg:#ffd166) "
